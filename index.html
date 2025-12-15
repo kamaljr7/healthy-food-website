@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthy Food Website</title>
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Healthy Food</h1>
+    <nav>
+        <a onclick="goToSection('home')">Home</a>
+        <a onclick="goToSection('menu')">Menu</a>
+        <a onclick="goToSection('benefits')">Benefits</a>
+        <a onclick="goToSection('about')">About</a>
+        <a onclick="goToSection('contact')">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Eat Healthy, Live Better</h2>
+        <p>Fresh and nutritious food for a better life</p>
+        <button onclick="goToSection('menu')">Explore Menu</button>
+    </div>
+</section>
+
+<!-- Menu -->
+<section class="menu" id="menu">
+    <h2>Our Healthy Menu</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="images/salad.jpg">
+            <h3>Salad Bowl</h3>
+            <p>Fresh vegetables with olive oil</p>
+        </div>
+
+        <div class="card">
+            <img src="images/chicken.jpg">
+            <h3>Grilled Chicken</h3>
+            <p>High protein and low fat</p>
+        </div>
+
+        <div class="card">
+            <img src="images/smoothie.jpg">
+            <h3>Fruit Smoothie</h3>
+            <p>100% natural fruits</p>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits -->
+<section class="benefits" id="benefits">
+    <h2>Importance of Healthy Food</h2>
+
+    <div class="benefit-boxes">
+        <div class="box">
+            <h3>Boosts Energy</h3>
+            <p>
+                Healthy food provides essential nutrients that increase
+                energy and improve daily performance.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Improves Immunity</h3>
+            <p>
+                Eating healthy strengthens the immune system and
+                protects the body from diseases.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Better Concentration</h3>
+            <p>
+                Balanced meals help improve focus and brain function,
+                especially for students.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About This Project</h2>
+    <p>
+        This website is a university project created using HTML, CSS
+        and JavaScript to promote healthy eating habits.
+    </p>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Healthy Food Website | University Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
